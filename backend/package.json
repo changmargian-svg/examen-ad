@@ -1,0 +1,23 @@
+{
+  "name": "examen-ad-backend",
+  "version": "1.0.0",
+  "description": "API REST de países (CRUD) para el examen de Aplicaciones Distribuidas",
+  "main": "index.js",
+  "private": true,
+  "scripts": {
+    "start": "node index.js",
+    "migrate": "knex migrate:latest",
+    "seed": "knex seed:run",
+    "migrate:rollback": "knex migrate:rollback"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "joi": "^17.13.3",
+    "knex": "^3.1.0",
+    "mysql2": "^3.11.5"
+  }
+}

@@ -1,0 +1,27 @@
+﻿{
+  "filasIniciales": 12,
+  "contador": "12",
+  "bannerValidacion": {
+    "titulo": "Datos inv├ílidos",
+    "texto": "Revise los campos marcados en rojo. La API rechaz├│ la solicitud (HTTP 400).",
+    "detalles": [
+      "nombre: \"nombre\" debe tener al menos 2 caracteres",
+      "continente: \"continente\" debe tener al menos 3 caracteres",
+      "capital: \"capital\" debe tener al menos 2 caracteres",
+      "poblacion: \"poblaci├│n\" no puede ser negativo"
+    ],
+    "erroresCampo": [
+      "\"nombre\" debe tener al menos 2 caracteres",
+      "\"continente\" debe tener al menos 3 caracteres",
+      "\"capital\" debe tener al menos 2 caracteres",
+      "\"poblaci├│n\" no puede ser negativo"
+    ]
+  },
+  "bannerCreacion": "Pa├¡s creado",
+  "filasTrasCrear": 13,
+  "idCreado": "18",
+  "bannerEdicion": "Pa├¡s actualizado",
+  "capitalEditada": "Capital Editada",
+  "bannerEliminacion": "Pa├¡s eliminado",
+  "filasTrasEliminar": 12
+}

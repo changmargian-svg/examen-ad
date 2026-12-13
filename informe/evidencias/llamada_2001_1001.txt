@@ -1,0 +1,276 @@
+﻿baresip 1001 pid=66014 ; 2001 pid=66015
+=== CONTACTOS ===
+
+  Contact:  <Aor/ContactUri..............................> <Hash....> <Status> <RTT(ms)..>
+==========================================================================================
+
+  Contact:  1001/sip:1001-0x61232a786420@10.10.10.128:5070 d908348d9f Avail         1.135
+  Contact:  2001/sip:2001-0x5f92d14b2420@10.10.10.128:5071 ee17f499f6 Avail         0.759
+
+Objects found: 2
+
+=== ENDPOINTS ===
+
+ Endpoint:  <Endpoint/CID.....................................>  <State.....>  <Channels.>
+    I/OAuth:  <AuthId/UserName...........................................................>
+        Aor:  <Aor............................................>  <MaxContact>
+      Contact:  <Aor/ContactUri..........................> <Hash....> <Status> <RTT(ms)..>
+  Transport:  <TransportId........>  <Type>  <cos>  <tos>  <BindAddress..................>
+   Identify:  <Identify/Endpoint.........................................................>
+        Match:  <criteria.........................>
+    Channel:  <ChannelId......................................>  <State.....>  <Time.....>
+        Exten: <DialedExten...........>  CLCID: <ConnectedLineCID.......>
+==========================================================================================
+
+ Endpoint:  1001                                                 Not in use    0 of inf
+     InAuth:  1001/1001
+        Aor:  1001                                               5
+      Contact:  1001/sip:1001-0x61232a786420@10.10.10.128: d908348d9f Avail         1.135
+
+ Endpoint:  2001                                                 Not in use    0 of inf
+     InAuth:  2001/2001
+        Aor:  2001                                               5
+      Contact:  2001/sip:2001-0x5f92d14b2420@10.10.10.128: ee17f499f6 Avail         0.759
+
+
+Objects found: 2
+
+=== MARCANDO 1001 DESDE 2001 ===
+=== CANALES ===
+Channel                                                                          Context                  Extension                Prio State   Application  Data                      CallerID        Duration Accountcode PeerAccount BridgeID            
+PJSIP/2001-00000004                                                              from-internal            1001                        2 Up      Dial         PJSIP/1001,30,tT          2001            00:00:04                         5920d604-aa13-46ea-a
+PJSIP/1001-00000005                                                              from-internal                                        1 Up      AppDial      (Outgoing Line)           1001            00:00:04                         5920d604-aa13-46ea-a
+2 active channels
+1 active call
+3 calls processed
+=== ULTIMAS LINEAS 2001 ===
+ua: using best effort AF: af=AF_INET
+call: alloc with params laddr=10.10.10.128, af=AF_INET, use_rtp=1
+call: use_video=0
+call: connecting to 'sip:1001@10.10.10.128'..
+call id: e9c8f2ee818b9362
+call: SIP Progress: 100 Trying (/)
+call: SIP Progress: 180 Ringing (/)
+aufile: writing speaker audio to /tmp/bp2001_play.wav
+call: got SDP answer (258 bytes)
+2001@10.10.10.128: Call answered: sip:1001@10.10.10.128
+aufile: stopping playback thread
+call: update media
+stream: update 'audio'
+stream: audio: starting RTCP with remote 192.168.3.7:10073
+audio: update
+audio: Set audio decoder: PCMU 8000Hz 1ch
+audio: start
+audio: create recv buffer [20 - 160 ms] [320 - 2560 bytes]
+aufile: writing speaker audio to /tmp/bp2001_play.wav
+audio: player started with sample format S16LE
+audio: Set audio encoder: PCMU 8000Hz 1ch
+audio: start
+aufile: loading input file '/tmp/bp2001_rec.wav'
+aufile: /tmp/bp2001_rec.wav: 8000 Hz, 1 channels, S16LE
+aufile: audio ptime=20 sampc=160
+aufile: read end of file
+aufile: loaded 480000 bytes
+audio: source started with sample format S16LE
+audio tx pipeline:      aufile ---> PCMU
+audio rx pipeline:      aufile <--- PCMU
+call: stream start (active=1)
+audio: start
+2001@10.10.10.128: Call established: sip:1001@10.10.10.128
+stream: incoming rtp for 'audio' established, receiving from 172.18.0.2:10072
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:03] audio=0/0 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:03] audio=64000/64000 (bit/s)    
+
+[0:00:04] audio=64000/64000 (bit/s)    
+
+[0:00:04] audio=64000/64000 (bit/s)    
+=== ULTIMAS LINEAS 1001 ===
+call: alloc with params laddr=10.10.10.128, af=AF_INET, use_rtp=0
+call: use_video=0
+audio: destroyed (started=0)
+1001@10.10.10.128: (prio 0) {0/UDP/v4} 200 OK (Asterisk PBX 24.0.0) [1 binding]
+[32mAll 1 useragent registered successfully! (4 ms)[;m
+ua: sipsess connect via UDP 10.10.10.128:5060 --> 10.10.10.128:5070
+1001@10.10.10.128: selected for 1001-0x61232a786420
+ua: using AF from sdp offer: af=AF_INET
+call: alloc with params laddr=10.10.10.128, af=AF_INET, use_rtp=1
+call: use_video=0
+call: answering call on line 1 from sip:2001@172.18.0.2 with 200
+call: update media
+stream: update 'audio'
+stream: audio: starting RTCP with remote 192.168.3.7:10013
+audio: update
+audio: Set audio decoder: PCMU 8000Hz 1ch
+audio: start
+audio: create recv buffer [20 - 160 ms] [320 - 2560 bytes]
+aufile: writing speaker audio to /tmp/bp1001_play.wav
+audio: player started with sample format S16LE
+audio: Set audio encoder: PCMU 8000Hz 1ch
+audio: start
+aufile: loading input file '/tmp/bp1001_rec.wav'
+aufile: /tmp/bp1001_rec.wav: 8000 Hz, 1 channels, S16LE
+aufile: audio ptime=20 sampc=160
+aufile: read end of file
+aufile: loaded 480000 bytes
+audio: source started with sample format S16LE
+audio tx pipeline:      aufile ---> PCMU
+audio rx pipeline:      aufile <--- PCMU
+call: stream start (active=1)
+audio: start
+1001@10.10.10.128: Call established: sip:2001@172.18.0.2
+
+[0:00:00] audio=0/0 (bit/s)    
+stream: incoming rtp for 'audio' established, receiving from 192.168.3.7:10012
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:00] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:01] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:02] audio=0/0 (bit/s)    
+
+[0:00:03] audio=0/0 (bit/s)    
+
+[0:00:03] audio=0/0 (bit/s)    
+
+[0:00:03] audio=64000/0 (bit/s)    
+
+[0:00:03] audio=64000/0 (bit/s)    
+
+[0:00:03] audio=64000/0 (bit/s)    
+
+[0:00:03] audio=64000/0 (bit/s)    
+
+[0:00:03] audio=64000/0 (bit/s)    
+
+[0:00:03] audio=64000/0 (bit/s)    
+
+[0:00:03] audio=64000/0 (bit/s)    
+
+[0:00:03] audio=64000/0 (bit/s)    
+
+[0:00:04] audio=64000/0 (bit/s)    
+
+[0:00:04] audio=64000/0 (bit/s)    
+=== LIMPIANDO ===

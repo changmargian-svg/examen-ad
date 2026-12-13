@@ -1,0 +1,53 @@
+﻿=== docker compose ps ===
+examen_asterisk | Up 36 seconds (healthy) | 0.0.0.0:5060->5060/udp, [::]:5060->5060/udp, 0.0.0.0:10000-10099->10000-10099/udp, [::]:10000-10099->10000-10099/udp
+examen_backend | Up 21 seconds (healthy) | 0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+examen_db | Up 28 seconds (healthy) | 3306/tcp, 33060/tcp
+
+=== logs backend ===
+examen_backend  | [api] MySQL disponible (intento 1)
+examen_backend  | [api] Migraciones OK (lote 1): ninguna pendiente
+examen_backend  | [seed] La tabla pais ya tiene 12 registros; no se sobrescribe
+examen_backend  | [api] Semillas OK: /app/db/seeds/202612130001_paises.js
+examen_backend  | [api] Escuchando en http://0.0.0.0:3000
+
+=== API /api ===
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 441
+ETag: W/"1b9-5GeddD8CztDRFhqLec+XyT+A5Tg"
+Date: Sun, 13 Dec 2026 21:53:02 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"servicio":"API de Pa├¡ses","version":"1.0.0","descripcion":"CRUD de pa├¡ses para el examen de Aplicaciones Distribuidas","endpoints":{"GET /api":"Informaci├│n del servicio","GET /api/salud":"Estado del servicio y de la base de datos","GET /api/pais":"Lista todos los pa├¡ses","GET /api/pais/:id":"Obtiene un pa├¡s por id","POST /api/pais":"Crea un pa├¡s","PUT /api/pais/:id":"Actualiza un pa├¡s","DELETE /api/pais/:id":"Elimina un pa├¡s"}}
+
+=== API /api/salud ===
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 179
+ETag: W/"b3-cHQJpaVMjEro5GPq9IUDVb+qXuQ"
+Date: Sun, 13 Dec 2026 21:53:02 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"ok":true,"servicio":"API de Pa├¡ses","version":"1.0.0","contenedor":"2f7a60cedb1b","db_host":"db","db_nombre":"pedidosr","db_version":"8.0.46","hora":"2026-12-13T21:53:02.413Z"}
+
+=== Total de paises ===
+12
+
+=== Endpoints Asterisk ===
+ Endpoint:  <Endpoint/CID.....................................>  <State.....>  <Channels.>
+ Endpoint:  1001                                                 Unavailable   0 of inf
+ Endpoint:  2001                                                 Unavailable   0 of inf
+
+=== Contactos SIP tras reiniciar MicroSIP ===
+
+  Contact:  <Aor/ContactUri..............................> <Hash....> <Status> <RTT(ms)..>
+==========================================================================================
+
+  Contact:  1001/sip:1001@10.10.10.1:63186;ob;x-ast-orig-h 54306a739f Avail         2.544
+
+Objects found: 1
+

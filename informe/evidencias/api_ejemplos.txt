@@ -1,0 +1,159 @@
+﻿
+================================================================================
+ GET /api
+================================================================================
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 441
+ETag: W/"1b9-5GeddD8CztDRFhqLec+XyT+A5Tg"
+Date: Sun, 13 Dec 2026 21:40:15 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"servicio":"API de Pa├¡ses","version":"1.0.0","descripcion":"CRUD de pa├¡ses para el examen de Aplicaciones Distribuidas","endpoints":{"GET /api":"Informaci├│n del servicio","GET /api/salud":"Estado del servicio y de la base de datos","GET /api/pais":"Lista todos los pa├¡ses","GET /api/pais/:id":"Obtiene un pa├¡s por id","POST /api/pais":"Crea un pa├¡s","PUT /api/pais/:id":"Actualiza un pa├¡s","DELETE /api/pais/:id":"Elimina un pa├¡s"}}
+
+================================================================================
+ GET /api/salud
+================================================================================
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 179
+ETag: W/"b3-IWqDR5Yy83tfOxm1IxJpLBYzW88"
+Date: Sun, 13 Dec 2026 21:40:16 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"ok":true,"servicio":"API de Pa├¡ses","version":"1.0.0","contenedor":"0a1a2c34f63a","db_host":"db","db_nombre":"pedidosr","db_version":"8.0.46","hora":"2026-12-13T21:40:16.040Z"}
+
+================================================================================
+ GET /api/pais
+================================================================================
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 2080
+ETag: W/"820-3NTjXZ0COIEUdLsuBdlvHnlFYDw"
+Date: Sun, 13 Dec 2026 21:40:16 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+[{"id":1,"nombre":"Ecuador","continente":"Am├®rica","capital":"Quito","poblacion":18001000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":2,"nombre":"Colombia","continente":"Am├®rica","capital":"Bogot├í","poblacion":52200000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":3,"nombre":"Per├║","continente":"Am├®rica","capital":"Lima","poblacion":34000000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":4,"nombre":"Argentina","continente":"Am├®rica","capital":"Buenos Aires","poblacion":46600000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":5,"nombre":"Chile","continente":"Am├®rica","capital":"Santiago","poblacion":19600000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":6,"nombre":"M├®xico","continente":"Am├®rica","capital":"Ciudad de M├®xico","poblacion":129000000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":7,"nombre":"Espa├▒a","continente":"Europa","capital":"Madrid","poblacion":48500000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":8,"nombre":"Francia","continente":"Europa","capital":"Par├¡s","poblacion":68200000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":9,"nombre":"Alemania","continente":"Europa","capital":"Berl├¡n","poblacion":84500000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":10,"nombre":"Jap├│n","continente":"Asia","capital":"Tokio","poblacion":124000000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":11,"nombre":"Canad├í","continente":"Am├®rica","capital":"Ottawa","poblacion":41000000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"},{"id":12,"nombre":"Australia","continente":"Ocean├¡a","capital":"Canberra","poblacion":27000000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"}]
+
+================================================================================
+ GET /api/pais/1
+================================================================================
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 170
+ETag: W/"aa-xO5OjdGNwZxInLEa3NjtQgk43ts"
+Date: Sun, 13 Dec 2026 21:40:16 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":1,"nombre":"Ecuador","continente":"Am├®rica","capital":"Quito","poblacion":18001000,"created_at":"2026-12-13T21:02:09.000Z","updated_at":"2026-12-13T21:02:09.000Z"}
+
+================================================================================
+ POST /api/pais (vÃ¡lido)
+================================================================================
+HTTP/1.1 201 Created
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 180
+ETag: W/"b4-FejzJuphNeFo8CLL7Soec287CsY"
+Date: Sun, 13 Dec 2026 21:40:16 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":19,"nombre":"Pais Ejemplo API","continente":"Pruebas","capital":"Ciudad API","poblacion":9999,"created_at":"2026-12-13T21:40:16.000Z","updated_at":"2026-12-13T21:40:16.000Z"}
+
+================================================================================
+ POST /api/pais (invÃ¡lido: dispara Joi -> 400)
+================================================================================
+HTTP/1.1 400 Bad Request
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 346
+ETag: W/"15a-M5Cp/ktXCR689JRCFfp5HXEos98"
+Date: Sun, 13 Dec 2026 21:40:16 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Datos inv├ílidos","detalle":[{"campo":"nombre","mensaje":"\"nombre\" debe tener al menos 2 caracteres"},{"campo":"continente","mensaje":"\"continente\" debe tener al menos 3 caracteres"},{"campo":"capital","mensaje":"\"capital\" debe tener al menos 2 caracteres"},{"campo":"poblacion","mensaje":"\"poblaci├│n\" no puede ser negativo"}]}
+
+================================================================================
+ GET /api/pais (buscar id del paÃ­s creado)
+================================================================================
+id creado = 19
+
+================================================================================
+ PUT /api/pais/19 (actualizar capital)
+================================================================================
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 189
+ETag: W/"bd-CD62ptV1JcW7+P6m8Aup3FjM/Ww"
+Date: Sun, 13 Dec 2026 21:40:23 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"id":19,"nombre":"Pais Ejemplo API","continente":"Pruebas","capital":"Capital Actualizada","poblacion":9999,"created_at":"2026-12-13T21:40:16.000Z","updated_at":"2026-12-13T21:40:23.000Z"}
+
+================================================================================
+ POST /api/pais duplicado (nombre repetido -> 409)
+================================================================================
+HTTP/1.1 409 Conflict
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 114
+ETag: W/"72-dema6S4P2OOjySlQbKXGbvU8v1Q"
+Date: Sun, 13 Dec 2026 21:40:23 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Ya existe un pa├¡s con ese nombre","detalle":[{"campo":"nombre","mensaje":"El nombre debe ser ├║nico"}]}
+
+================================================================================
+ GET /api/pais/999999 (inexistente -> 404)
+================================================================================
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 31
+ETag: W/"1f-7ADyAQqAm1nWeexLyIxxtSHba6U"
+Date: Sun, 13 Dec 2026 21:40:23 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Pa├¡s no encontrado"}
+
+================================================================================
+ DELETE /api/pais/19
+================================================================================
+HTTP/1.1 200 OK
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 26
+ETag: W/"1a-eaeW/GLgVqc+296oIVSnGl701nM"
+Date: Sun, 13 Dec 2026 21:40:23 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"ok":true,"eliminado":19}
+
+================================================================================
+ GET /api/pais/19 (ya eliminado -> 404)
+================================================================================
+HTTP/1.1 404 Not Found
+Access-Control-Allow-Origin: *
+Content-Type: application/json; charset=utf-8
+Content-Length: 31
+ETag: W/"1f-7ADyAQqAm1nWeexLyIxxtSHba6U"
+Date: Sun, 13 Dec 2026 21:40:23 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
+
+{"error":"Pa├¡s no encontrado"}

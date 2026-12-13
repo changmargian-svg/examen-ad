@@ -1,0 +1,6 @@
+﻿{
+  "estado": "API en l├¡nea",
+  "config": "Conectado a la base \"pedidosr\" ┬À MySQL 8.0.46",
+  "contador": "12",
+  "bannerVisible": false
+}

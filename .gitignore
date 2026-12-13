@@ -1,0 +1,17 @@
+# Variables de entorno reales (nunca se versionan)
+.env
+
+# Dependencias
+node_modules/
+
+# Artefactos y temporales
+*.log
+.DS_Store
+Thumbs.db
+dist/
+coverage/
+.vscode/
+.idea/
+
+# Evidencias generadas localmente que no forman parte del código
+evidencias/*.tmp

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Países · Examen Aplicaciones Distribuidas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="marca">
+      <span class="logo" aria-hidden="true">🌎</span>
+      <div>
+        <h1>Gestión de Países</h1>
+        <p>CRUD con MySQL · API Node.js en Docker · Frontend en el host</p>
+      </div>
+    </div>
+    <div id="estado" class="estado estado-espera" title="Estado de la API">
+      <span class="punto" aria-hidden="true"></span>
+      <span id="estadoTexto">Comprobando…</span>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="panel panel-config">
+      <div class="config-campo">
+        <label for="apiBase">URL base de la API</label>
+        <input id="apiBase" type="url" spellcheck="false" placeholder="http://localhost:3000/api" />
+      </div>
+      <button id="btnProbar" type="button" class="boton secundario">Probar conexión</button>
+      <span id="configMsg" class="config-msg" aria-live="polite"></span>
+    </section>
+
+    <div id="banner" class="banner oculto" role="alert">
+      <div class="banner-cuerpo">
+        <strong id="bannerTitulo"></strong>
+        <p id="bannerTexto"></p>
+        <ul id="bannerDetalle"></ul>
+      </div>
+      <button id="bannerCerrar" type="button" class="banner-cerrar" aria-label="Cerrar aviso">×</button>
+    </div>
+
+    <div class="rejilla">
+      <section class="panel">
+        <div class="panel-cabecera">
+          <h2 id="formTitulo">Nuevo país</h2>
+          <span id="formModo" class="etiqueta oculto">Editando</span>
+        </div>
+
+        <form id="formPais" novalidate autocomplete="off">
+          <div class="campo">
+            <label for="nombre">Nombre <span class="req">*</span></label>
+            <input id="nombre" name="nombre" type="text" maxlength="100" placeholder="Ej. Ecuador" />
+            <small class="error-campo" data-error="nombre"></small>
+          </div>
+
+          <div class="campo">
+            <label for="continente">Continente <span class="req">*</span></label>
+            <input id="continente" name="continente" type="text" maxlength="50" placeholder="Ej. América" />
+            <small class="error-campo" data-error="continente"></small>
+          </div>
+
+          <div class="campo">
+            <label for="capital">Capital <span class="req">*</span></label>
+            <input id="capital" name="capital" type="text" maxlength="100" placeholder="Ej. Quito" />
+            <small class="error-campo" data-error="capital"></small>
+          </div>
+
+          <div class="campo">
+            <label for="poblacion">Población <span class="req">*</span></label>
+            <input id="poblacion" name="poblacion" type="number" min="0" step="1" placeholder="Ej. 18001000" />
+            <small class="error-campo" data-error="poblacion"></small>
+          </div>
+
+          <div class="acciones-form">
+            <button id="btnGuardar" type="submit" class="boton">Crear país</button>
+            <button id="btnCancelar" type="button" class="boton secundario oculto">Cancelar edición</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="panel panel-tabla">
+        <div class="panel-cabecera">
+          <h2>Países registrados <span id="contador" class="contador">0</span></h2>
+          <button id="btnRecargar" type="button" class="boton secundario pequeño">↻ Recargar</button>
+        </div>
+
+        <div class="tabla-scroll">
+          <table id="tablaPaises">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>País</th>
+                <th>Continente</th>
+                <th>Capital</th>
+                <th class="num">Población</th>
+                <th class="acciones-col">Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="cuerpoTabla"></tbody>
+          </table>
+        </div>
+        <p id="sinDatos" class="vacio oculto">No hay países registrados. Cree el primero con el formulario.</p>
+        <p id="cargando" class="vacio">Cargando países…</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <span>Examen de Aplicaciones Distribuidas · Docker + MySQL 8 + Node.js + Asterisk</span>
+    <span id="horaActual"></span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+name: examen-ad
+
+services:
+  # ---------------------------------------------------------------------------
+  # Base de datos: MySQL 8 oficial. NO publica el puerto 3306 al host.
+  # ---------------------------------------------------------------------------
+  db:
+    image: mysql:8.0
+    container_name: examen_db
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${DB_NAME}
+      MYSQL_USER: ${DB_USER}
+      MYSQL_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - mysql_data:/var/lib/mysql
+    networks:
+      - data_net
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -uroot -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 25s
+
+  # ---------------------------------------------------------------------------
+  # API REST en Node.js. Espera a que MySQL esté "healthy" antes de arrancar.
+  # ---------------------------------------------------------------------------
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: examen_backend
+    restart: unless-stopped
+    environment:
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_USER: ${DB_USER}
+      DB_PASSWORD: ${DB_PASSWORD}
+      DB_NAME: ${DB_NAME}
+      PORT: "3000"
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - data_net
+      - app_net
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "node",
+          "-e",
+          "fetch('http://127.0.0.1:3000/api').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  # ---------------------------------------------------------------------------
+  # Asterisk (PJSIP). Publica señalización SIP y el rango RTP.
+  # ---------------------------------------------------------------------------
+  asterisk:
+    build:
+      context: ./asterisk
+    container_name: examen_asterisk
+    restart: unless-stopped
+    environment:
+      EXTERNAL_IP: ${EXTERNAL_IP}
+      LOCAL_NET: ${LOCAL_NET}
+      SIP_PASS_1001: ${SIP_PASS_1001}
+      SIP_PASS_2001: ${SIP_PASS_2001}
+    ports:
+      - "5060:5060/udp"
+      - "10000-10099:10000-10099/udp"
+    networks:
+      - app_net
+
+volumes:
+  mysql_data:
+    name: examen_mysql_data
+
+networks:
+  data_net:
+    name: examen_data_net
+    driver: bridge
+    internal: true
+  app_net:
+    name: examen_app_net
+    driver: bridge

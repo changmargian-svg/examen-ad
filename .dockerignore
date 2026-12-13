@@ -1,0 +1,11 @@
+.git
+.gitignore
+.env
+.env.example
+node_modules
+**/node_modules
+frontend
+asterisk
+informe
+evidencias
+*.md

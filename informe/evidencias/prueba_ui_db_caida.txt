@@ -1,0 +1,6 @@
+﻿{
+  "estado": "API sin conexi├│n",
+  "titulo": "Base de datos no disponible",
+  "texto": "Base de datos no disponible",
+  "detalle": []
+}

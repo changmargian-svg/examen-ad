@@ -1,0 +1,90 @@
+; ============================================================================
+;  Asterisk - Examen de Aplicaciones Distribuidas
+;  Endpoint 1001 -> MicroSIP en el PC del anfitrión
+;  Endpoint 2001 -> Zoiper / Linphone en el teléfono
+;
+;  Este archivo es una PLANTILLA. El entrypoint del contenedor reemplaza:
+;    __EXTERNAL_IP__    -> IP LAN del host (variable EXTERNAL_IP)
+;    __LOCAL_NET__      -> subred LAN (variable LOCAL_NET)
+;    __SIP_PASS_1001__  -> contraseña de 1001
+;    __SIP_PASS_2001__  -> contraseña de 2001
+; ============================================================================
+
+; ----------------------------- Transporte SIP -------------------------------
+[transport-udp]
+type=transport
+protocol=udp
+bind=0.0.0.0:5060
+allow_reload=yes
+
+; --------------------------- Configuración NAT ------------------------------
+; El contenedor está detrás de la NAT del anfitrión / de Docker. Estas
+; directivas hacen que el SDP y la señalización anuncien la IP LAN del host,
+; no la IP interna del contenedor.
+external_media_address=__EXTERNAL_IP__
+external_signaling_address=__EXTERNAL_IP__
+local_net=__LOCAL_NET__
+
+; ============================================================================
+;  Extensión 1001 - MicroSIP (PC)
+; ============================================================================
+[1001]
+type=endpoint
+context=from-internal
+disallow=all
+allow=ulaw
+allow=alaw
+auth=1001
+aors=1001
+direct_media=no
+rtp_symmetric=yes
+force_rport=yes
+rewrite_contact=yes
+media_use_received_transport=yes
+media_address=__EXTERNAL_IP__
+timers=no
+
+[1001]
+type=auth
+auth_type=userpass
+username=1001
+password=__SIP_PASS_1001__
+
+[1001]
+type=aor
+max_contacts=5
+remove_existing=yes
+qualify_frequency=30
+qualify_timeout=3.0
+
+; ============================================================================
+;  Extensión 2001 - Softphone del teléfono (Zoiper / Linphone)
+; ============================================================================
+[2001]
+type=endpoint
+context=from-internal
+disallow=all
+allow=ulaw
+allow=alaw
+auth=2001
+aors=2001
+direct_media=no
+rtp_symmetric=yes
+force_rport=yes
+rewrite_contact=yes
+media_use_received_transport=yes
+media_address=__EXTERNAL_IP__
+timers=no
+
+[2001]
+type=auth
+auth_type=userpass
+username=2001
+password=__SIP_PASS_2001__
+
+[2001]
+type=aor
+max_contacts=5
+remove_existing=yes
+qualify_frequency=30
+qualify_timeout=3.0
