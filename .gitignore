@@ -15,3 +15,4 @@ coverage/
 
 # Evidencias generadas localmente que no forman parte del código
 evidencias/*.tmp
+~$*
