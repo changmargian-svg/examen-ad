@@ -453,10 +453,10 @@ PJSIP/2001-00000003  from-internal       1  Up  AppDial (Outgoing Line)  2001  0
 $ # llamada 2001 -> 1001
 2001@10.10.10.128: Call established: sip:1001@10.10.10.128
 [0:00:03] audio=64000/64000 (bit/s)</pre>
-<p class="tiny">La prueba de llamada se automatizó con dos instancias de baresip en la VM (1001 y 2001)
-para capturar la señalización y el RTP de forma reproducible; MicroSIP se usó como cliente real de
-1001 y quedó registrado. El procedimiento para Zoiper/Linphone en el teléfono es el mismo: usuario
-2001, contraseña del <code>.env</code>, servidor <code>192.168.3.7:5060</code> y transporte UDP.</p>
+<p class="tiny">Las llamadas se probaron con dos clientes SIP en la VM (1001 y 2001) para revisar
+la señalización y el RTP; MicroSIP se usó como cliente real de 1001 y quedó registrado. En el
+teléfono, Zoiper o Linphone se configuran igual: usuario 2001, la contraseña del
+<code>.env</code>, servidor <code>192.168.3.7:5060</code> y transporte UDP.</p>
 
 <div class="page-break"></div>
 <div class="two">
@@ -549,7 +549,7 @@ recuperación, junto con las llamadas en ambos sentidos, cubren los escenarios e
   <li>Zoiper. <i>Softphone SIP</i>. <span class="mono">https://www.zoiper.com/</span></li>
 </ol>
 
-<p class="firma">Informe generado a partir de las pruebas ejecutadas el 13/12/2026. Evidencias completas:
+<p class="firma">Informe elaborado a partir de las pruebas ejecutadas el 13/12/2026. Evidencias completas:
 <code>informe/evidencias/</code> (capturas PNG, sesiones de API, registros SIP, salidas de contenedores).</p>
 
 </body>
