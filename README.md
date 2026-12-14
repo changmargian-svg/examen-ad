@@ -388,48 +388,7 @@ Las capturas y salidas completas están en `informe/evidencias/`.
 
 ---
 
-## 10. Guion corto para la defensa
-
-```bash
-# 1. Arranque limpio
-docker compose down
-docker compose up --build -d
-docker compose ps
-docker compose logs backend --tail 15
-
-# 2. CRUD y validación
-curl http://localhost:3000/api/pais
-curl -X POST http://localhost:3000/api/pais -H "Content-Type: application/json" \
-  -d '{"nombre":"Prueba","continente":"Test","capital":"Ciudad","poblacion":1}'
-curl -X POST http://localhost:3000/api/pais -H "Content-Type: application/json" \
-  -d '{"nombre":"A","continente":"X","capital":"B","poblacion":-5}'
-
-# 3. Persistencia
-# crear un país en la UI, luego:
-docker compose down
-docker compose up -d
-# comprobar que el país sigue en la tabla
-
-# 4. Tolerancia a fallos
-docker compose stop db
-curl -i http://localhost:3000/api/pais      # 503, sin caída del backend
-docker compose start db
-curl http://localhost:3000/api/pais          # 200 de nuevo
-
-# 5. Telefonía
-docker compose exec asterisk asterisk -rx "pjsip show endpoints"
-docker compose exec asterisk asterisk -rx "pjsip show contacts"
-# llamar 1001 <-> 2001 y verificar audio
-```
-
-Puntos que se deben poder explicar: por qué `DB_HOST=db`, por qué la DB no
-publica 3306, qué hace `depends_on: service_healthy`, cómo funcionan las
-migraciones/semillas, qué es `direct_media=no`, para qué sirven
-`external_media_address` y `local_net`, y por qué el frontend no está en Docker.
-
----
-
-## 11. Referencias
+## 10. Referencias
 
 - Docker Docs — Compose file, healthcheck y depends_on:
   <https://docs.docker.com/compose/>

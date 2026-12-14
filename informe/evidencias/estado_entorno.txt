@@ -1,0 +1,22 @@
+﻿=== Estado del entorno (2026-12-13 20:43) ===
+
+=== Contenedores ===
+examen_asterisk | Up 58 seconds (healthy) | 0.0.0.0:5060->5060/udp, [::]:5060->5060/udp, 0.0.0.0:10000-10099->10000-10099/udp, [::]:10000-10099->10000-10099/udp
+examen_backend | Up 58 seconds (healthy) | 0.0.0.0:3000->3000/tcp, [::]:3000->3000/tcp
+examen_db | Up 58 seconds (healthy) | 3306/tcp, 33060/tcp
+
+=== Contactos SIP ===
+
+  Contact:  <Aor/ContactUri..............................> <Hash....> <Status> <RTT(ms)..>
+==========================================================================================
+
+  Contact:  1001/sip:1001@10.10.10.1:64909;ob;x-ast-orig-h 2c66011f9d Avail         1.334
+
+Objects found: 1
+
+
+=== Endpoints ===
+ Endpoint:  <Endpoint/CID.....................................>  <State.....>  <Channels.>
+ Endpoint:  1001                                                 Not in use    0 of inf
+      Contact:  1001/sip:1001@10.10.10.1:64909;ob;x-ast-or 2c66011f9d Avail         1.334
+ Endpoint:  2001                                                 Unavailable   0 of inf
