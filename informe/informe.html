@@ -2,321 +2,129 @@
 <html lang="es">
 <head>
 <meta charset="utf-8" />
-<title>Informe — Examen de Aplicaciones Distribuidas</title>
+<title>Informe APA — Examen de Aplicaciones Distribuidas</title>
 <style>
-  @page { size: A4; margin: 11mm 12mm 11mm 12mm; }
+  @page { size: A4; margin: 20mm 20mm 18mm 20mm; }
   * { box-sizing: border-box; }
-  body {
-    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
-    font-size: 9.55pt;
-    line-height: 1.28;
-    color: #1b2430;
-    margin: 0;
-  }
-  h1 { font-size: 22pt; line-height: 1.12; margin: 4px 0 6px; color: #0f2a4a; }
-  h2 {
-    font-size: 13pt;
-    color: #0f2a4a;
-    margin: 11px 0 5px;
-    padding-bottom: 2px;
-    border-bottom: 2px solid #2b6cb0;
-    page-break-after: avoid;
-  }
-  h3 { font-size: 10.4pt; color: #14507f; margin: 8px 0 3px; page-break-after: avoid; }
-  p { margin: 3px 0 5px; text-align: justify; }
-  ul, ol { margin: 3px 0 6px 17px; padding: 0; }
-  li { margin: 1.5px 0; }
-  .eyebrow {
-    font-size: 8.8pt; letter-spacing: 2px; text-transform: uppercase;
-    color: #2b6cb0; font-weight: 700; margin-top: 2px;
-  }
-  .sub { font-size: 11.5pt; color: #3d4b5c; margin: 0 0 10px; }
-  .meta {
-    width: 100%; border-collapse: collapse; margin: 8px 0 12px;
-    font-size: 9pt; background: #f2f6fb;
-  }
-  .meta td { padding: 5px 8px; border: 1px solid #d7e2ee; }
-  .meta td:first-child { width: 24%; font-weight: 700; color: #14507f; }
-  .abstract {
-    border-left: 4px solid #2b6cb0; background: #f7fafc;
-    padding: 8px 11px; font-size: 9.4pt; margin: 8px 0 4px;
-  }
-  table { width: 100%; border-collapse: collapse; font-size: 8.5pt; margin: 5px 0 7px; page-break-inside: avoid; }
-  th { background: #0f2a4a; color: #fff; text-align: left; padding: 4px 5px; font-weight: 600; }
-  td { border: 1px solid #ccd8e4; padding: 3px 5px; vertical-align: top; }
-  tr:nth-child(even) td { background: #f7f9fc; }
-  code, .mono { font-family: Consolas, "Courier New", monospace; font-size: 8.3pt; }
-  pre {
-    font-family: Consolas, "Courier New", monospace;
-    font-size: 7.7pt; line-height: 1.24;
-    background: #0f1e2e; color: #e6edf5;
-    padding: 6px 8px; border-radius: 3px;
-    white-space: pre-wrap; overflow-wrap: anywhere;
-    margin: 4px 0 6px; page-break-inside: avoid;
-  }
-  pre.light { background: #f3f6fa; color: #1b2430; border: 1px solid #d7e2ee; }
-  .note {
-    background: #fff8e6; border: 1px solid #f0d48a; border-left: 4px solid #d69e2e;
-    padding: 6px 9px; font-size: 9pt; margin: 7px 0;
-  }
-  .ok { color: #1f7a4d; font-weight: 700; }
-  .bad { color: #b02a2a; font-weight: 700; }
-  figure { margin: 6px 0 8px; page-break-inside: avoid; text-align: center; }
-  figure img { max-width: 100%; border: 1px solid #b9c8d8; border-radius: 3px; }
-  figure.shot img { width: 82%; }
-  figcaption { font-size: 8.4pt; color: #4a5a6b; margin-top: 3px; font-style: italic; }
-  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-  .two figure { margin: 4px 0; }
-  .two img { width: 100%; }
-  .small { width: 92%; }
-  .tiny { font-size: 8.4pt; color: #4a5a6b; }
-  .kpi { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 7px 0 9px; }
-  .kpi div { background: #eef4fb; border: 1px solid #cfddec; padding: 6px; text-align: center; }
-  .kpi b { display: block; font-size: 14pt; color: #14507f; }
-  .kpi span { font-size: 7.8pt; color: #4a5a6b; }
+  body { font-family: "Times New Roman", Times, serif; font-size: 12pt; line-height: 2; color: #000; margin: 0; }
   .page-break { page-break-before: always; }
-  .avoid { page-break-inside: avoid; }
-  .diagram { width: 100%; margin: 6px 0 4px; }
-  .refs li { margin: 2px 0; font-size: 8.8pt; }
-  .firma { margin-top: 16px; font-size: 9pt; color: #4a5a6b; }
+  .portada { text-align: center; padding-top: 48mm; line-height: 2; }
+  .portada h1 { font-size: 16pt; font-weight: bold; line-height: 1.5; margin: 0 auto 16mm; max-width: 150mm; }
+  .portada p { margin: 0; }
+  h2 { font-size: 12pt; font-weight: bold; text-align: center; margin: 14pt 0 8pt; line-height: 1.5; page-break-after: avoid; }
+  h3 { font-size: 12pt; font-weight: bold; text-align: left; margin: 10pt 0 6pt; line-height: 1.5; page-break-after: avoid; }
+  p { text-align: justify; margin: 0 0 8pt; }
+  ul { margin: 0 0 8pt 14mm; padding: 0; }
+  li { margin: 0 0 4pt; }
+  table { width: 100%; border-collapse: collapse; font-size: 9.5pt; line-height: 1.25; margin: 6pt 0 10pt; page-break-inside: avoid; }
+  th, td { border: 1px solid #777; padding: 3pt 4pt; text-align: left; vertical-align: top; }
+  th { background: #eee; }
+  pre { font-family: Consolas, "Courier New", monospace; font-size: 8.5pt; line-height: 1.35; background: #f4f4f4; padding: 6pt 8pt; white-space: pre-wrap; overflow-wrap: anywhere; margin: 6pt 0 10pt; page-break-inside: avoid; }
+  figure { margin: 6pt 0 10pt; page-break-inside: avoid; text-align: center; }
+  figure img { max-width: 100%; border: 1px solid #aaa; }
+  figcaption { font-size: 10pt; line-height: 1.5; margin-top: 3pt; }
+  .dos { display: grid; grid-template-columns: 1fr 1fr; gap: 8pt; }
+  .dos figure { margin: 2pt 0; }
+  .dos img { width: 100%; }
+  .resumen { max-width: 165mm; margin: 0 auto; }
+  .palabras { margin-top: 10pt; }
+  .refs { padding-left: 12mm; text-indent: -12mm; margin: 0 0 8pt; }
+  .diagrama { width: 100%; margin: 4pt 0; }
+  .nota { font-size: 10pt; line-height: 1.5; }
 </style>
 </head>
 <body>
 
-<div class="eyebrow">Examen práctico · Aplicaciones Distribuidas</div>
-<h1>CRUD de Países en contenedores y telefonía IP con Asterisk</h1>
-<p class="sub">MySQL 8 · Node.js 20 · Docker Compose · PJSIP · MicroSIP / Zoiper</p>
-
-<table class="meta">
-  <tr><td>Modalidad</td><td>Examen práctico individual — aplicación distribuida con tres contenedores y softphones reales</td></tr>
-  <tr><td>Entorno probado</td><td>Windows 11 (host, 192.168.3.7) + Ubuntu en VMware (10.10.10.128, Docker 29 / Compose v5)</td></tr>
-  <tr><td>Repositorio</td><td><code>examen-ad/</code> — <code>compose.yaml</code>, <code>.env.example</code>, <code>README.md</code>, <code>backend/</code>, <code>db/</code>, <code>asterisk/</code>, <code>frontend/</code></td></tr>
-  <tr><td>Fecha</td><td>13 de diciembre de 2026</td></tr>
-</table>
-
-<div class="abstract">
-<b>Resumen.</b> Se construyó una aplicación distribuida con una base MySQL 8, una API REST en Node.js
-y un PBX Asterisk, cada uno en su propio contenedor, más un frontend estático ejecutado en el host.
-La API implementa el CRUD de países con validación Joi, migraciones y semillas Knex, y tolerancia a la
-caída de la base (HTTP 503 sin caída del proceso). Asterisk permite registrar dos softphones
-(MicroSIP 1001 y Zoiper/Linphone 2001) y establecer llamadas bidireccionales con audio a través del
-contenedor. Se verificaron arranque limpio, persistencia tras <code>down/up</code>, recuperación de la
-base, CRUD completo desde la interfaz y llamadas en ambos sentidos.
+<div class="portada">
+  <h1>CRUD de países en contenedores y telefonía IP con Asterisk</h1>
+  <p>Margian Chang</p>
+  <p>Aplicaciones Distribuidas</p>
+  <p>Docente: [nombre del docente]</p>
+  <p>Universidad [nombre de la institución]</p>
+  <p>13 de diciembre de 2026</p>
 </div>
 
+<div class="page-break"></div>
+<h2>Resumen</h2>
+<div class="resumen">
+<p>Este trabajo presenta una aplicación distribuida formada por una base MySQL 8, una API REST en Node.js, un servidor Asterisk y un frontend estático ejecutado en el host. Implementé un CRUD de países con validación Joi, migraciones y semillas Knex, y un servicio de telefonía IP que permite registrar dos softphones y llamar entre ellos. El objetivo fue demostrar el funcionamiento de servicios independientes conectados por red: la API expone los datos sin publicar MySQL, y Asterisk gestiona la señalización SIP y el audio RTP. Realicé pruebas de arranque, persistencia, caída y recuperación de la base, operaciones desde la interfaz y llamadas en ambos sentidos. Los resultados muestran que el sistema cumple lo solicitado y que sus fallos se hacen visibles sin detener el resto de los servicios.</p>
+<p class="palabras"><b>Palabras clave:</b> aplicaciones distribuidas, Docker Compose, API REST, MySQL, Asterisk, SIP.</p>
+</div>
+
+<div class="page-break"></div>
 <h2>a) Introducción</h2>
-<p>El examen pide demostrar que un conjunto de servicios heterogéneos puede funcionar como un sistema
-distribuido: una base de datos relacional, una API HTTP, una interfaz web y un servicio de telefonía IP,
-cada uno con su propio ciclo de vida, su propia configuración y sus propios puertos. La aplicación
-elegida es un <b>CRUD de países</b> que permite listar, crear, editar y eliminar registros, con validación
-en el servidor y mensajes claros en la interfaz. De forma paralela, el sistema incluye <b>Asterisk</b>
-para registrar dos extensiones SIP y realizar llamadas entre el PC y el teléfono.</p>
-
-<h3>Objetivos</h3>
-<ul>
-  <li>Orquestar tres servicios con <code>docker compose</code>, redes y volumen nombrado, sin publicar MySQL.</li>
-  <li>Crear el esquema exclusivamente con migraciones Knex y poblar con una semilla idempotente de al menos 10 países.</li>
-  <li>Exponer una API REST en el puerto 3000 con validación Joi, CORS, códigos HTTP correctos y respuesta 503 cuando la base falla.</li>
-  <li>Servir un frontend en el host que consuma la API y muestre la tabla, el formulario, los errores de validación y un banner cuando el backend no responde.</li>
-  <li>Configurar Asterisk con PJSIP, NAT y plan de marcado para llamadas bidireccionales con audio entre 1001 y 2001.</li>
-  <li>Documentar la puesta en marcha desde cero y demostrar el funcionamiento con evidencias reproducibles.</li>
-</ul>
-
-<h3>Alcance y decisiones generales</h3>
-<p>La aplicación se ejecuta en un host Windows con Docker dentro de una VM Ubuntu, un escenario que
-obliga a resolver NAT en dos niveles (VMware y Docker). El frontend queda fuera de Docker por requisito
-y se sirve con un servidor estático. Las credenciales reales viven en <code>.env</code>, que no se
-versiona; el repositorio incluye <code>.env.example</code> con valores de plantilla. Las pruebas se
-automatizaron con <code>curl</code>, Playwright/Edge y softphones SIP; las capturas y salidas completas
-están en <code>informe/evidencias/</code>.</p>
+<p>El trabajo consistió en construir un sistema con servicios separados y observables. Elegí un CRUD de países porque permite probar operaciones HTTP complejas con pocos datos y, al mismo tiempo, dejar espacio para un segundo servicio con requisitos distintos: la telefonía IP. La aplicación tiene tres contenedores —MySQL, backend y Asterisk— y una interfaz web que se ejecuta fuera de Docker, según lo pedido.</p>
+<p>Trabajé en un equipo Windows con Docker instalado dentro de una máquina virtual Ubuntu. Esa decisión me obligó a tratar con dos niveles de red: la red interna de Compose y el NAT de VMware. Por eso dediqué parte del tiempo a revisar puertos, direcciones anunciadas en el SDP y reglas del firewall, además de la lógica de la API.</p>
 
 <h2>b) Arquitectura y puertos</h2>
-<p>La arquitectura separa responsabilidades en tres contenedores y dos clientes externos. El navegador
-del host consume el frontend estático; el frontend llama a la API publicada en el puerto 3000; la API
-accede a MySQL por una red interna; y los softphones hablan SIP/RTP con Asterisk. La base de datos no
-tiene ruta directa desde el host: su puerto 3306 no se publica.</p>
-
-<svg class="diagram" viewBox="0 0 940 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de arquitectura">
-  <defs>
-    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
-      <path d="M0,0 L8,4 L0,8 Z" fill="#2b6cb0"/>
-    </marker>
-    <marker id="arrowGreen" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
-      <path d="M0,0 L8,4 L0,8 Z" fill="#1f7a4d"/>
-    </marker>
-  </defs>
-
-  <rect x="4" y="10" width="220" height="330" rx="8" fill="#f4f7fb" stroke="#b9c8d8"/>
-  <text x="114" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2a4a">Clientes en la LAN</text>
-
-  <rect x="24" y="52" width="180" height="76" rx="6" fill="#fff" stroke="#2b6cb0"/>
-  <text x="114" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#14507f">PC · MicroSIP</text>
-  <text x="114" y="93" text-anchor="middle" font-size="10" fill="#334">extensión 1001</text>
-  <text x="114" y="110" text-anchor="middle" font-size="9" fill="#5a6b7c">SIP/RTP</text>
-
-  <rect x="24" y="230" width="180" height="76" rx="6" fill="#fff" stroke="#2b6cb0"/>
-  <text x="114" y="252" text-anchor="middle" font-size="11" font-weight="700" fill="#14507f">Teléfono · Zoiper</text>
-  <text x="114" y="271" text-anchor="middle" font-size="10" fill="#334">extensión 2001</text>
-  <text x="114" y="288" text-anchor="middle" font-size="9" fill="#5a6b7c">SIP/RTP · misma Wi-Fi</text>
-
-  <rect x="258" y="10" width="300" height="330" rx="8" fill="#eef4fb" stroke="#b9c8d8"/>
-  <text x="408" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2a4a">Host Windows · 192.168.3.7</text>
-
-  <rect x="278" y="52" width="260" height="76" rx="6" fill="#fff" stroke="#1f7a4d"/>
-  <text x="408" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#1f7a4d">Navegador + frontend :5500</text>
-  <text x="408" y="93" text-anchor="middle" font-size="9" fill="#5a6b7c">HTML/CSS/JS · Live Server / serve</text>
-  <text x="408" y="109" text-anchor="middle" font-size="9" fill="#5a6b7c">banner de error y mensajes Joi</text>
-
-  <rect x="278" y="178" width="260" height="120" rx="6" fill="#fff" stroke="#d69e2e"/>
-  <text x="408" y="199" text-anchor="middle" font-size="10.5" font-weight="700" fill="#8a5a00">VMware NAT · reenvío de puertos</text>
-  <text x="408" y="218" text-anchor="middle" font-size="9" fill="#5a6b7c">5060/UDP y 10000–10099/UDP</text>
-  <text x="408" y="235" text-anchor="middle" font-size="9" fill="#5a6b7c">host 192.168.3.7 → VM 10.10.10.128</text>
-  <text x="408" y="252" text-anchor="middle" font-size="9" fill="#5a6b7c">SDP anuncia 192.168.3.7</text>
-  <text x="408" y="272" text-anchor="middle" font-size="9" fill="#8a5a00">3000/TCP también reenviado a la VM</text>
-
-  <rect x="592" y="10" width="344" height="330" rx="8" fill="#f4f7fb" stroke="#b9c8d8"/>
-  <text x="764" y="30" text-anchor="middle" font-size="12" font-weight="700" fill="#0f2a4a">VM Ubuntu · Docker · 10.10.10.128</text>
-
-  <rect x="612" y="52" width="304" height="72" rx="6" fill="#fff" stroke="#2b6cb0"/>
-  <text x="764" y="74" text-anchor="middle" font-size="11" font-weight="700" fill="#14507f">asterisk · PJSIP</text>
-  <text x="764" y="92" text-anchor="middle" font-size="9" fill="#5a6b7c">5060/UDP · RTP 10000–10099/UDP</text>
-  <text x="764" y="108" text-anchor="middle" font-size="9" fill="#5a6b7c">endpoints 1001 y 2001 · dialplan</text>
-
-  <rect x="612" y="148" width="304" height="72" rx="6" fill="#fff" stroke="#1f7a4d"/>
-  <text x="764" y="170" text-anchor="middle" font-size="11" font-weight="700" fill="#1f7a4d">backend · Node.js/Express</text>
-  <text x="764" y="188" text-anchor="middle" font-size="9" fill="#5a6b7c">:3000 · Joi · Knex · CORS</text>
-  <text x="764" y="204" text-anchor="middle" font-size="9" fill="#5a6b7c">migraciones + semillas al arrancar</text>
-
-  <rect x="612" y="244" width="304" height="72" rx="6" fill="#fff" stroke="#b02a2a"/>
-  <text x="764" y="266" text-anchor="middle" font-size="11" font-weight="700" fill="#8a1f1f">db · MySQL 8</text>
-  <text x="764" y="284" text-anchor="middle" font-size="9" fill="#5a6b7c">:3306 solo red interna · volumen</text>
-  <text x="764" y="300" text-anchor="middle" font-size="9" fill="#5a6b7c">examen_mysql_data</text>
-
-  <line x1="204" y1="90" x2="278" y2="200" stroke="#2b6cb0" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <line x1="204" y1="268" x2="278" y2="250" stroke="#2b6cb0" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <line x1="538" y1="220" x2="612" y2="100" stroke="#2b6cb0" stroke-width="1.6" marker-end="url(#arrow)"/>
-  <line x1="538" y1="90" x2="612" y2="180" stroke="#1f7a4d" stroke-width="1.6" marker-end="url(#arrowGreen)"/>
-  <line x1="764" y1="220" x2="764" y2="244" stroke="#b02a2a" stroke-width="1.6" marker-end="url(#arrow)"/>
-
-  <text x="238" y="150" font-size="8.5" fill="#2b6cb0">SIP + RTP</text>
-  <text x="556" y="168" font-size="8.5" fill="#1f7a4d">HTTP /api</text>
-  <text x="772" y="236" font-size="8.5" fill="#b02a2a">SQL 3306</text>
+<p>El navegador del host consume el frontend y este llama a la API en el puerto 3000. El backend accede a MySQL por una red interna y no expone el puerto 3306. Los softphones se conectan a Asterisk por SIP y RTP. La figura 1 resume el flujo entre los componentes.</p>
+<svg class="diagrama" viewBox="0 0 920 210" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagrama de arquitectura">
+  <defs><marker id="a" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#333"/></marker></defs>
+  <rect x="5" y="20" width="150" height="60" fill="#fff" stroke="#333"/><text x="80" y="45" text-anchor="middle" font-size="11">MicroSIP 1001</text><text x="80" y="64" text-anchor="middle" font-size="10">PC · SIP/RTP</text>
+  <rect x="5" y="130" width="150" height="60" fill="#fff" stroke="#333"/><text x="80" y="155" text-anchor="middle" font-size="11">Zoiper 2001</text><text x="80" y="174" text-anchor="middle" font-size="10">Teléfono · Wi-Fi</text>
+  <rect x="205" y="15" width="190" height="85" fill="#f2f2f2" stroke="#333"/><text x="300" y="38" text-anchor="middle" font-size="11" font-weight="bold">Host + frontend :5500</text><text x="300" y="58" text-anchor="middle" font-size="10">Navegador · HTML/CSS/JS</text><text x="300" y="78" text-anchor="middle" font-size="9">NAT: 5060, 3000 y RTP</text>
+  <rect x="205" y="120" width="190" height="70" fill="#f2f2f2" stroke="#333"/><text x="300" y="145" text-anchor="middle" font-size="11" font-weight="bold">VM Ubuntu · Docker</text><text x="300" y="165" text-anchor="middle" font-size="10">10.10.10.128</text>
+  <rect x="455" y="15" width="190" height="85" fill="#fff" stroke="#333"/><text x="550" y="40" text-anchor="middle" font-size="11" font-weight="bold">asterisk</text><text x="550" y="60" text-anchor="middle" font-size="10">5060/UDP · RTP 10000-10099</text><text x="550" y="80" text-anchor="middle" font-size="10">1001 y 2001</text>
+  <rect x="455" y="120" width="190" height="70" fill="#fff" stroke="#333"/><text x="550" y="145" text-anchor="middle" font-size="11" font-weight="bold">backend</text><text x="550" y="165" text-anchor="middle" font-size="10">3000/TCP · Joi · Knex</text>
+  <rect x="705" y="120" width="190" height="70" fill="#fff" stroke="#333"/><text x="800" y="145" text-anchor="middle" font-size="11" font-weight="bold">db · MySQL 8</text><text x="800" y="165" text-anchor="middle" font-size="10">3306 solo interna</text>
+  <line x1="155" y1="50" x2="205" y2="60" stroke="#333" marker-end="url(#a)"/><line x1="155" y1="160" x2="205" y2="160" stroke="#333" marker-end="url(#a)"/>
+  <line x1="395" y1="60" x2="455" y2="60" stroke="#333" marker-end="url(#a)"/><line x1="395" y1="160" x2="455" y2="160" stroke="#333" marker-end="url(#a)"/>
+  <line x1="645" y1="155" x2="705" y2="155" stroke="#333" marker-end="url(#a)"/>
 </svg>
-
-<h3>Servicios, redes y puertos</h3>
+<p class="nota">Figura 1. Componentes del sistema y comunicación entre ellos.</p>
 <table>
-  <tr><th>Servicio</th><th>Imagen / build</th><th>Red</th><th>Puerto publicado</th><th>Función</th></tr>
-  <tr><td><code>db</code></td><td><code>mysql:8.0</code></td><td><code>data_net</code> (interna)</td><td><b>ninguno</b> (3306 no publicado)</td><td>Datos persistentes en <code>examen_mysql_data</code></td></tr>
-  <tr><td><code>backend</code></td><td><code>backend/Dockerfile</code></td><td><code>data_net</code> + <code>app_net</code></td><td><code>3000:3000/tcp</code></td><td>API REST, Joi, Knex, CORS, healthcheck</td></tr>
-  <tr><td><code>asterisk</code></td><td><code>asterisk/Dockerfile</code></td><td><code>app_net</code></td><td><code>5060:5060/udp</code>, <code>10000-10099:10000-10099/udp</code></td><td>Registro SIP, dialplan y puente RTP</td></tr>
-  <tr><td>Frontend</td><td>Estático (host)</td><td>LAN / host</td><td><code>5500/tcp</code> (servidor local)</td><td>Tabla, formulario y manejo de errores</td></tr>
+  <tr><th>Servicio</th><th>Puerto publicado</th><th>Función principal</th></tr>
+  <tr><td>db</td><td>Ninguno (3306 interno)</td><td>Datos en el volumen examen_mysql_data</td></tr>
+  <tr><td>backend</td><td>3000/TCP</td><td>API REST, Joi, Knex y CORS</td></tr>
+  <tr><td>asterisk</td><td>5060/UDP y 10000–10099/UDP</td><td>Registro SIP y puente RTP</td></tr>
+  <tr><td>Frontend</td><td>5500/TCP en el host</td><td>Interfaz de usuario</td></tr>
 </table>
+<p class="nota">Tabla 1. Servicios, puertos y responsabilidades.</p>
 
-<p><b>Aislamiento.</b> <code>data_net</code> es una red <code>internal: true</code>: solo el backend y MySQL
-pueden verse. <code>app_net</code> conecta backend y Asterisk, pero no expone la base. Los softphones
-solo alcanzan los puertos publicados de Asterisk. Esta separación reduce la superficie de ataque y hace
-que el único camino a los datos sea la API.</p>
+<h2>c) Contenerización</h2>
+<p>Usé <code>docker compose</code> para describir los tres servicios, dos redes y un volumen nombrado. El backend tiene su propio Dockerfile basado en <code>node:20-alpine</code> y arranca con <code>node index.js</code>. El contexto de construcción es la raíz del proyecto para poder copiar las migraciones y semillas dentro de la imagen (Docker Inc., s.f.).</p>
+<ul>
+  <li>MySQL 8 con usuario propio, healthcheck con <code>mysqladmin ping</code> y volumen persistente.</li>
+  <li>El backend espera a que la base esté sana (<code>depends_on: service_healthy</code>) y luego ejecuta las migraciones y la semilla.</li>
+  <li>La semilla solo inserta si la tabla está vacía, para no sobrescribir cambios hechos desde la interfaz.</li>
+  <li>Asterisk genera <code>pjsip.conf</code> desde una plantilla con los valores del archivo <code>.env</code>; las contraseñas no quedan en la imagen.</li>
+</ul>
+<pre>backend:
+  build: { context: ., dockerfile: backend/Dockerfile }
+  environment: { DB_HOST: db, DB_NAME: ${DB_NAME}, DB_USER: ${DB_USER} }
+  ports: ["3000:3000"]
+  depends_on: { db: { condition: service_healthy } }
+  networks: [data_net, app_net]</pre>
 
-<h2>c) Contenerización y cambios técnicos</h2>
+<div class="page-break"></div>
+<h2>d) API REST</h2>
+<p>La API expone <code>/api</code>, <code>/api/salud</code> y el recurso <code>/api/pais</code> con sus operaciones GET, POST, PUT y DELETE. Validé los datos con Joi y devolví <code>abortEarly: false</code> para mostrar todos los errores a la vez. Cuando MySQL no responde, la API devuelve 503 y sigue en ejecución (Knex.js, s.f.).</p>
 <table>
-  <tr><th>Elemento</th><th>Decisión</th><th>Motivo</th></tr>
-  <tr><td>MySQL</td><td>Imagen oficial <code>mysql:8.0</code>, usuario no root para la app, volumen nombrado, healthcheck con <code>mysqladmin ping</code>.</td><td>Persistencia real, credenciales por entorno y arranque ordenado.</td></tr>
-  <tr><td>Backend</td><td><code>node:20-alpine</code>, <code>npm ci --omit=dev</code>, <code>CMD ["node","index.js"]</code>.</td><td>Build reproducible, sin nodemon, sin dependencias de desarrollo.</td></tr>
-  <tr><td>Contexto de build</td><td>Contexto raíz <code>.</code> y <code>dockerfile: backend/Dockerfile</code>.</td><td>Permite copiar <code>db/migrations</code> y <code>db/seeds</code> dentro de la imagen.</td></tr>
-  <tr><td>Orden de arranque</td><td><code>depends_on: db: condition: service_healthy</code> + reintentos en <code>esperarMySQL()</code>.</td><td>Evita migrar contra una base a medio iniciar.</td></tr>
-  <tr><td>Healthcheck API</td><td><code>fetch('http://127.0.0.1:3000/api')</code>.</td><td>Comprueba que el proceso responde; no acopla la vida del contenedor al estado de MySQL.</td></tr>
-  <tr><td>Asterisk</td><td>Imagen <code>andrius/asterisk</code>, <code>entrypoint.sh</code> genera <code>pjsip.conf</code> desde plantilla.</td><td>Las contraseñas e IP no se hornean en la imagen; se inyectan desde <code>.env</code>.</td></tr>
-  <tr><td>Frontend</td><td>Fuera de Docker, servido en el host.</td><td>Requisito del examen y separación cliente/servidor.</td></tr>
+  <tr><th>Método y ruta</th><th>Respuesta correcta</th><th>Errores</th></tr>
+  <tr><td>GET /api/pais</td><td>200 · lista de países</td><td>503</td></tr>
+  <tr><td>GET /api/pais/:id</td><td>200 · un país</td><td>400, 404, 503</td></tr>
+  <tr><td>POST /api/pais</td><td>201 · país creado</td><td>400, 409, 503</td></tr>
+  <tr><td>PUT /api/pais/:id</td><td>200 · país actualizado</td><td>400, 404, 409, 503</td></tr>
+  <tr><td>DELETE /api/pais/:id</td><td>200 · confirmación</td><td>400, 404, 503</td></tr>
+  <tr><td>GET /api/salud</td><td>200 · versión de MySQL</td><td>503</td></tr>
 </table>
-
-<pre>services:
-  backend:
-    build: { context: ., dockerfile: backend/Dockerfile }
-    environment:
-      DB_HOST: db
-      DB_PORT: "3306"
-      DB_USER: ${DB_USER}
-      DB_PASSWORD: ${DB_PASSWORD}
-      DB_NAME: ${DB_NAME}
-      PORT: "3000"
-    ports: ["3000:3000"]
-    depends_on:
-      db: { condition: service_healthy }
-    networks: [data_net, app_net]
-    healthcheck:
-      test: ["CMD","node","-e","fetch('http://127.0.0.1:3000/api').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]</pre>
-
-<p>El backend espera a MySQL, ejecuta <code>db.migrate.latest()</code> y <code>db.seed.run()</code> y
-recién entonces llama a <code>app.listen()</code>. La semilla comprueba si <code>pais</code> tiene filas:
-si ya hay datos, no inserta nada. Así se conservan las ediciones del usuario tras reiniciar. El
-<code>knexfile.js</code> lee <code>DB_HOST</code>, <code>DB_USER</code>, <code>DB_PASSWORD</code> y
-<code>DB_NAME</code>, y usa <code>allowPublicKeyRetrieval: true</code> para la autenticación
-<code>caching_sha2_password</code> de MySQL 8 sin TLS.</p>
-
-<h2>d) API REST y ejemplos</h2>
-<p>La API responde en <code>http://localhost:3000/api</code>, habilita CORS y devuelve JSON con
-<code>Content-Type: application/json; charset=utf-8</code>. Los errores de validación se generan con Joi
-usando <code>abortEarly: false</code>, de modo que se informan <b>todos</b> los campos inválidos.</p>
-
-<table>
-  <tr><th>Método</th><th>Ruta</th><th>Éxito</th><th>Errores posibles</th></tr>
-  <tr><td>GET</td><td><code>/api</code></td><td>200 — información del servicio</td><td>—</td></tr>
-  <tr><td>GET</td><td><code>/api/salud</code></td><td>200 — estado y versión de MySQL</td><td>503 si la base no responde</td></tr>
-  <tr><td>GET</td><td><code>/api/pais</code></td><td>200 — arreglo de países</td><td>503</td></tr>
-  <tr><td>GET</td><td><code>/api/pais/:id</code></td><td>200 — país</td><td>400 id inválido, 404, 503</td></tr>
-  <tr><td>POST</td><td><code>/api/pais</code></td><td>201 — país creado</td><td>400 Joi, 409 duplicado, 503</td></tr>
-  <tr><td>PUT</td><td><code>/api/pais/:id</code></td><td>200 — país actualizado</td><td>400, 404, 409, 503</td></tr>
-  <tr><td>DELETE</td><td><code>/api/pais/:id</code></td><td>200 — <code>{"ok":true,"eliminado":id}</code></td><td>400, 404, 503</td></tr>
-</table>
-
-<pre class="light">POST /api/pais
-{"nombre":"Pais Ejemplo API","continente":"Pruebas","capital":"Ciudad API","poblacion":9999}
-
-HTTP/1.1 201 Created
-{"id":19,"nombre":"Pais Ejemplo API","continente":"Pruebas","capital":"Ciudad API",
- "poblacion":9999,"created_at":"2026-12-13T21:40:16.000Z","updated_at":"2026-12-13T21:40:16.000Z"}</pre>
-
-<pre class="light">POST /api/pais   (nombre de 1 carácter, población negativa)
-HTTP/1.1 400 Bad Request
+<p class="nota">Tabla 2. Endpoints y códigos de respuesta.</p>
+<pre>POST /api/pais con datos inválidos → HTTP 400
 {"error":"Datos inválidos","detalle":[
   {"campo":"nombre","mensaje":"\"nombre\" debe tener al menos 2 caracteres"},
-  {"campo":"continente","mensaje":"\"continente\" debe tener al menos 3 caracteres"},
-  {"campo":"capital","mensaje":"\"capital\" debe tener al menos 2 caracteres"},
-  {"campo":"poblacion","mensaje":"\"población\" no puede ser negativo"}]}</pre>
+  {"campo":"poblacion","mensaje":"\"población\" no puede ser negativo"}]}
 
-<pre class="light">POST /api/pais   (nombre repetido)
-HTTP/1.1 409 Conflict
-{"error":"Ya existe un país con ese nombre",
- "detalle":[{"campo":"nombre","mensaje":"El nombre debe ser único"}]}
-
-GET /api/pais/999999
-HTTP/1.1 404 Not Found
-{"error":"País no encontrado"}</pre>
-
-<p>Cuando MySQL está detenido, cualquier operación que lo requiera responde 503 con un mensaje estable
-y sin detalles internos. El proceso sigue vivo, el healthcheck de la API continúa respondiendo y la
-recuperación es automática cuando la base vuelve:</p>
-
-<pre class="light">GET /api/pais   (MySQL detenido)
-HTTP/1.1 503 Service Unavailable
+GET /api/pais con MySQL detenido → HTTP 503
 {"error":"Base de datos no disponible",
  "detalle":"La operación no se pudo completar. Intente nuevamente en unos segundos."}</pre>
 
 <h2>e) Configuración de Asterisk</h2>
-<p>Asterisk usa PJSIP con un transporte UDP en <code>0.0.0.0:5060</code>, dos endpoints con
-autenticación usuario/contraseña y un plan de marcado que envía las llamadas por
-<code>PJSIP/1001</code> o <code>PJSIP/2001</code>. La configuración se genera al arrancar desde
-<code>pjsip.conf.template</code>; así las contraseñas y la IP del host no quedan en la imagen.</p>
-
-<pre>; pjsip.conf (fragmento generado)
-[transport-udp]
+<p>Configuré dos endpoints PJSIP, 1001 para MicroSIP y 2001 para el teléfono, con autenticación usuario/contraseña y códecs ulaw y alaw. El plan de marcado envía las llamadas a la extensión destino y usa <code>direct_media=no</code> para que el audio pase por Asterisk. Las opciones <code>rtp_symmetric</code>, <code>force_rport</code> y <code>rewrite_contact</code> ayudan con el NAT; <code>external_media_address</code> y <code>local_net</code> indican la dirección que debe anunciarse en el SDP (Asterisk Project, s.f.).</p>
+<pre>[transport-udp]
 type=transport
 protocol=udp
 bind=0.0.0.0:5060
-allow_reload=yes
-
 external_media_address=192.168.3.7
-external_signaling_address=192.168.3.7
 local_net=192.168.3.0/24
 
 [1001]
@@ -324,233 +132,77 @@ type=endpoint
 context=from-internal
 disallow=all
 allow=ulaw
-allow=alaw
-auth=1001
-aors=1001
 direct_media=no
 rtp_symmetric=yes
-force_rport=yes
 rewrite_contact=yes
 media_address=192.168.3.7
-timers=no
 
-[1001]
-type=auth
-auth_type=userpass
-username=1001
-password=Clave1001
+; extensions.conf
+exten =&gt; 2001,1,Dial(PJSIP/2001,30,tT)
+ same =&gt; n,Playback(vm-nobodyavail)
+ same =&gt; n,Hangup()</pre>
 
-[1001]
-type=aor
-max_contacts=5
-remove_existing=yes
-qualify_frequency=30
-qualify_timeout=3.0</pre>
-
-<table>
-  <tr><th>Directiva</th><th>Para qué sirve</th></tr>
-  <tr><td><code>direct_media=no</code></td><td>Obliga a que el audio pase por Asterisk en lugar de ir directo entre softphones; permite aplicar NAT y observar la llamada.</td></tr>
-  <tr><td><code>rtp_symmetric=yes</code></td><td>Envía el RTP de vuelta al mismo puerto desde el que llegó, atravesando NAT.</td></tr>
-  <tr><td><code>force_rport=yes</code> / <code>rewrite_contact=yes</code></td><td>Corrige la dirección y el puerto del contacto según la IP/puerto reales del paquete SIP.</td></tr>
-  <tr><td><code>external_media_address</code> / <code>media_address</code></td><td>Anuncian en el SDP la IP LAN del host (192.168.3.7), no la IP interna del contenedor.</td></tr>
-  <tr><td><code>local_net</code></td><td>Indica qué red es local para no aplicar la traducción de NAT a los paquetes internos.</td></tr>
-  <tr><td><code>timers=no</code></td><td>Desactiva el temporizador de sesión SIP para simplificar la práctica y evitar renovaciones innecesarias.</td></tr>
-</table>
-
-<pre>; extensions.conf
-[from-internal]
-exten => 1001,1,NoOp(Llamada desde ${CALLERID(num)} hacia MicroSIP 1001)
- same => n,Dial(PJSIP/1001,30,tT)
- same => n,Playback(vm-nobodyavail)
- same => n,Hangup()
-
-exten => 2001,1,NoOp(Llamada desde ${CALLERID(num)} hacia el teléfono 2001)
- same => n,Dial(PJSIP/2001,30,tT)
- same => n,Playback(vm-nobodyavail)
- same => n,Hangup()
-
-exten => 600,1,Answer()
- same => n,Echo()
- same => n,Hangup()</pre>
-
-<p><code>rtp.conf</code> limita el rango a <code>10000–10099</code>, exactamente el publicado en
-<code>compose.yaml</code>. Las extensiones de prueba <b>600</b> (eco) y <b>601</b> (mensaje de
-bienvenida) permiten validar audio y conectividad sin depender de otro softphone.</p>
-
-<h2>f) Flujo SIP/RTP de una llamada</h2>
-<p>El registro y la llamada usan SIP sobre UDP; el audio viaja por RTP en el rango publicado. Como
-<code>direct_media=no</code>, Asterisk termina ambos tramos y reenvía el audio, lo que además permite
-ver los dos canales activos durante la prueba.</p>
-
-<pre class="light">REGISTRO
-  MicroSIP 1001  ── REGISTER ──────────────►  Asterisk:5060
-                 ◄─ 401 Unauthorized ───────
-                 ── REGISTER + credenciales ►
-                 ◄─ 200 OK ─────────────────   (contacto guardado en el AOR)
-
-LLAMADA 1001 → 2001
-  1001 ── INVITE sip:2001 ──► Asterisk ── INVITE ──► 2001
-       ◄─ 100 Trying ────────           ◄─ 100 ────
-       ◄─ 180 Ringing ───────           ◄─ 180 ────
-       ◄─ 200 OK ────────────           ◄─ 200 ────
-  1001 ── ACK ──────────────► Asterisk ── ACK ────► 2001
-       ═════════ RTP 10000–10099/UDP (ulaw/alaw) ═════════
-  1001 ── BYE ──────────────► Asterisk ── BYE ────► 2001
-       ◄─ 200 OK ────────────           ◄─ 200 ────</pre>
-
-<p>En el escenario del laboratorio, el teléfono envía SIP a <code>192.168.3.7:5060</code>; VMware NAT
-lo reenvía a la VM <code>10.10.10.128:5060</code> y el contenedor lo recibe en su puerto 5060. El SDP
-generado por Asterisk anuncia <code>192.168.3.7</code> para el audio, de modo que el teléfono manda RTP
-al host y este lo reenvía al rango 10000–10099 de la VM. El PC puede usar directamente la IP de la VM o
-la del host; en ambos casos el SDP coincide con la IP que el softphone puede alcanzar.</p>
-
-<h2 class="page-break">g) Pruebas y evidencias</h2>
-<div class="kpi">
-  <div><b>12</b><span>países sembrados</span></div>
-  <div><b>201/200/200/404</b><span>CRUD por API</span></div>
-  <div><b>503 → 200</b><span>caída y recuperación</span></div>
-  <div><b>64 kbit/s</b><span>audio por sentido</span></div>
-</div>
-
-<table>
-  <tr><th>Prueba</th><th>Procedimiento</th><th>Resultado observado</th></tr>
-  <tr><td>Arranque limpio</td><td><code>docker compose up --build -d</code></td><td>3 contenedores arriba; db/backend <code>healthy</code>; migraciones y 12 países.</td></tr>
-  <tr><td>CRUD API</td><td>GET, POST, PUT, DELETE con <code>curl</code></td><td>201, 200, 200, 200; GET posterior 404.</td></tr>
-  <tr><td>Validación Joi</td><td>POST con nombre de 1 carácter y población negativa</td><td>400 con cuatro mensajes por campo; la UI los muestra en rojo y en el banner.</td></tr>
-  <tr><td>Duplicado</td><td>POST con un nombre existente</td><td>409 con detalle <code>nombre</code>.</td></tr>
-  <tr><td>Persistencia</td><td>Crear marcador, <code>down</code>, <code>up -d</code></td><td>13 registros antes y después; el seed no duplica (13 → «no se sobrescribe»).</td></tr>
-  <tr><td>Base caída</td><td><code>docker compose stop db</code></td><td>API 503; backend y Asterisk siguen <code>Up</code>; sin reinicios.</td></tr>
-  <tr><td>Recuperación</td><td><code>docker compose start db</code></td><td>API vuelve a 200 y los datos están intactos.</td></tr>
-  <tr><td>Frontend</td><td>Tabla, alta, edición, borrado con confirmación</td><td>Contador y tabla se actualizan; banner verde de éxito; confirmación nativa al borrar.</td></tr>
-  <tr><td>Fallo visible en UI</td><td>Detener MySQL y abrir el frontend</td><td>Banner rojo «Base de datos no disponible»; al recuperar, «API en línea» y tabla completa.</td></tr>
-  <tr><td>Registro SIP</td><td>MicroSIP 1001 contra Asterisk</td><td>Contacto <code>1001/... Avail</code> en <code>pjsip show contacts</code>; RTT ~2 ms.</td></tr>
-  <tr><td>Llamada 1001 → 2001</td><td>Marcar 2001 desde 1001</td><td>2 canales, 1 llamada activa, audio 64000 bit/s.</td></tr>
-  <tr><td>Llamada 2001 → 1001</td><td>Marcar 1001 desde 2001</td><td>Llamada establecida; audio 64000/64000 bit/s.</td></tr>
-</table>
-
-<figure class="shot">
-  <img src="evidencias/frontend_tabla.png" alt="Tabla de países cargada desde la API" />
-  <figcaption>Figura 1. Frontend en el host: tabla con los 12 países sembrados, estado «API en línea» y formulario de alta.</figcaption>
-</figure>
-
-<figure class="shot">
-  <img src="evidencias/frontend_validacion.png" alt="Errores de validación Joi en el frontend" />
-  <figcaption>Figura 2. Validación Joi: la API responde 400 y la interfaz marca cada campo y lista los cuatro mensajes.</figcaption>
-</figure>
-
-<h3>Evidencia de telefonía IP</h3>
-<pre class="light">$ docker exec examen_asterisk asterisk -rx "pjsip show contacts"
-  Contact:  1001/sip:1001@10.10.10.1:53391;ob;x-ast-orig-h 48d47ea307 Avail  2.280
-
-$ # llamada 1001 -> 2001
-2001@10.10.10.128: Call established: sip:1001@172.18.0.2
-stream: incoming rtp for 'audio' established, receiving from 192.168.3.7:10052
-[0:00:03] audio=64000/0 (bit/s)
-PJSIP/1001-00000002  from-internal  2001  2  Up  Dial  PJSIP/2001,30,tT  1001  00:00:04
-PJSIP/2001-00000003  from-internal       1  Up  AppDial (Outgoing Line)  2001  00:00:04
-2 active channels · 1 active call
-
-$ # llamada 2001 -> 1001
-2001@10.10.10.128: Call established: sip:1001@10.10.10.128
-[0:00:03] audio=64000/64000 (bit/s)</pre>
-<p class="tiny">Las llamadas se probaron con dos clientes SIP en la VM (1001 y 2001) para revisar
-la señalización y el RTP; MicroSIP se usó como cliente real de 1001 y quedó registrado. En el
-teléfono, Zoiper o Linphone se configuran igual: usuario 2001, la contraseña del
-<code>.env</code>, servidor <code>192.168.3.7:5060</code> y transporte UDP.</p>
+<h2>f) Flujo de una llamada</h2>
+<p>El registro usa REGISTER, una respuesta 401 y un segundo REGISTER con credenciales. Para llamar, Asterisk recibe el INVITE de 1001, lo reenvía a 2001 y mantiene ambos tramos de audio. El rango RTP está limitado a 10000–10099 y coincide con los puertos reenviados en la red (IETF, 2002, 2003).</p>
+<pre>1001 ── REGISTER ──► Asterisk ── 401 ──► 1001 ── REGISTER + auth ──► 200 OK
+1001 ── INVITE 2001 ──► Asterisk ── INVITE ──► 2001
+      ◄── 180 Ringing ──           ◄── 200 OK ──
+      ═══ RTP 10000–10099/UDP, ulaw/alaw ═══
+1001 ── BYE ──► Asterisk ── BYE ──► 2001</pre>
 
 <div class="page-break"></div>
-<div class="two">
-  <figure>
-    <img src="evidencias/frontend_db_caida.png" alt="Banner de base de datos no disponible" />
-    <figcaption>Figura 3. MySQL detenido: banner rojo «Base de datos no disponible».</figcaption>
-  </figure>
-  <figure>
-    <img src="evidencias/frontend_recuperado.png" alt="Frontend recuperado tras volver MySQL" />
-    <figcaption>Figura 4. MySQL reiniciado: la API se recupera y la tabla vuelve a cargar.</figcaption>
-  </figure>
+<h2>g) Pruebas y evidencias</h2>
+<p>Probé el arranque limpio, las operaciones del CRUD, la validación, la persistencia y la caída de MySQL. También registré los softphones y comprobé las llamadas en ambos sentidos. La tabla 3 resume los resultados obtenidos.</p>
+<table>
+  <tr><th>Prueba</th><th>Resultado</th></tr>
+  <tr><td>Compose up --build</td><td>3 contenedores healthy, 12 países cargados</td></tr>
+  <tr><td>CRUD por API y desde la interfaz</td><td>201, 200, 200 y 404 correctos</td></tr>
+  <tr><td>Validación y nombre duplicado</td><td>400 con detalle por campo y 409</td></tr>
+  <tr><td>Down y up</td><td>Los 12 registros persisten; la semilla no duplica</td></tr>
+  <tr><td>Stop db / start db</td><td>503 sin caída del backend y recuperación automática</td></tr>
+  <tr><td>Registro SIP</td><td>1001 y 2001 en estado Avail</td></tr>
+  <tr><td>Llamadas 1001 ↔ 2001</td><td>Audio 64000 bit/s en ambos sentidos</td></tr>
+</table>
+<p class="nota">Tabla 3. Resumen de pruebas realizadas.</p>
+<div class="dos">
+  <figure><img src="evidencias/frontend_tabla.png" alt="Tabla de países"/><figcaption>Figura 2. Lista de países cargada desde la API.</figcaption></figure>
+  <figure><img src="evidencias/frontend_validacion.png" alt="Errores de validación"/><figcaption>Figura 3. Mensajes de validación en la interfaz.</figcaption></figure>
 </div>
-
-<h3>Persistencia y caída de la base</h3>
-<pre class="light">POST /api/pais  ->  {"id":16,"nombre":"Pais Marcador", ...}
-total antes de down  = 13
-total después de up  = 13
-[seed] La tabla pais ya tiene 13 registros; no se sobrescribe
-
-$ docker compose stop db
-HTTP/1.1 503 Service Unavailable
-{"error":"Base de datos no disponible", ...}
-examen_asterisk | Up 20 minutes (healthy)
-examen_backend  | Up 30 seconds (healthy)
-
-$ docker compose start db
-GET /api/pais tras recuperar -> HTTP 200
-{"ok":true, ..., "db_version":"8.0.46"}</pre>
+<div class="dos">
+  <figure><img src="evidencias/frontend_db_caida.png" alt="Base de datos no disponible"/><figcaption>Figura 4. Aviso cuando MySQL está detenido.</figcaption></figure>
+  <figure><img src="evidencias/frontend_recuperado.png" alt="API recuperada"/><figcaption>Figura 5. Interfaz después de reiniciar MySQL.</figcaption></figure>
+</div>
+<pre>$ pjsip show contacts
+  1001/sip:1001@10.10.10.1:63186  Avail  2.544
+$ llamada 1001 → 2001
+  2 active channels · 1 active call · audio=64000/64000 bit/s</pre>
 
 <h2>h) Análisis desde los sistemas distribuidos</h2>
 <ul>
-  <li><b>Despliegue independiente.</b> Cada servicio tiene su imagen, su ciclo de vida y su healthcheck.
-      Se puede reconstruir el backend sin tocar MySQL ni Asterisk, y reiniciar la base sin detener la API.</li>
-  <li><b>Comunicación por red.</b> El frontend habla HTTP con la API; la API habla SQL con MySQL; los
-      softphones hablan SIP/RTP con Asterisk. No hay llamadas en memoria entre procesos: todos los
-      límites son de red, con puertos y protocolos explícitos.</li>
-  <li><b>Aislamiento y seguridad.</b> MySQL vive en una red interna sin ruta desde el host; solo el
-      backend la alcanza. Asterisk está en otra red y no puede acceder a la base. Los secretos se
-      inyectan por entorno y <code>.env</code> no se versiona.</li>
-  <li><b>Tolerancia a fallos.</b> La caída de MySQL no tumba la API: las peticiones fallan rápido con
-      503 y el proceso se recupera solo. El frontend convierte ese fallo en un banner visible, en lugar
-      de una pantalla en blanco.</li>
-  <li><b>Estado y persistencia.</b> El estado durable está en el volumen de MySQL; los contenedores son
-      desechables. La semilla idempotente evita sobrescribir datos al reiniciar, un problema clásico de
-      los seeds no controlados.</li>
-  <li><b>Consistencia y disponibilidad.</b> El sistema prioriza disponibilidad de la API y tolerancia a
-      particiones (AP) frente a consistencia fuerte: durante la caída de la base no se aceptan escrituras
-      y se informa el fallo, en lugar de encolar operaciones o simular éxito.</li>
-  <li><b>Latencia y tiempo real.</b> SIP/RTP agregra un requisito de tiempo real que HTTP no tiene. El
-      audio usa UDP y un rango de puertos acotado; el NAT se resuelve con <code>rtp_symmetric</code> y
-      direcciones externas explícitas.</li>
-  <li><b>Observabilidad.</b> Los healthchecks, <code>docker compose ps</code>, los logs por servicio y
-      <code>pjsip show contacts/endpoints</code> permiten diagnosticar en qué capa está el problema.</li>
-  <li><b>Límite del diseño.</b> Todo corre en un solo host físico (con una VM), por lo que no hay
-      tolerancia a la caída del host ni escalado horizontal real. El diseño sí separa los componentes
-      como para mover cada contenedor a máquinas distintas.</li>
+  <li><b>Servicios independientes.</b> Cada contenedor tiene su propio ciclo de vida; pude reconstruir el backend sin tocar la base ni Asterisk.</li>
+  <li><b>Comunicación por red.</b> El frontend usa HTTP, la API usa SQL y los softphones usan SIP y RTP. No hay memoria compartida entre procesos.</li>
+  <li><b>Aislamiento.</b> MySQL no se publica y solo el backend lo alcanza. Los secretos se pasan por variables de entorno.</li>
+  <li><b>Fallos visibles.</b> Al detener MySQL, la API responde 503 y la interfaz lo muestra. El proceso no se cae y se recupera sin intervención.</li>
+  <li><b>Persistencia.</b> El estado durable vive en el volumen; los contenedores pueden descartarse y volver a crearse.</li>
+  <li><b>Tiempo real.</b> El audio añade una restricción que HTTP no tiene: puertos UDP acotados y direcciones correctas en el SDP.</li>
+  <li><b>Limitación.</b> Todo está en un mismo equipo, por lo que no hay tolerancia a la caída del host ni escalado horizontal real.</li>
 </ul>
 
-<h2>i) Problemas encontrados y conclusiones</h2>
-<table>
-  <tr><th>Problema</th><th>Causa</th><th>Solución aplicada</th></tr>
-  <tr><td>El backend no arrancaba: <code>Tarn: unsupported option acquireConnectionTimeout</code></td><td>La opción estaba dentro de <code>pool</code>.</td><td>Se movió a la raíz de la configuración de Knex.</td></tr>
-  <tr><td>Error de autenticación con MySQL 8</td><td><code>caching_sha2_password</code> sin TLS.</td><td><code>allowPublicKeyRetrieval: true</code> y credenciales por entorno.</td></tr>
-  <tr><td>Asterisk reiniciaba en bucle</td><td>Al definir <code>ENTRYPOINT</code> se borraba el <code>CMD</code> heredado de la imagen.</td><td>Se volvió a declarar el <code>CMD</code> de Asterisk en el Dockerfile.</td></tr>
-  <tr><td>Un softphone no registraba</td><td>Contraseña distinta a la del <code>.env</code> y cliente apuntando al servidor anterior.</td><td>Se unificaron las credenciales y se reinició el cliente; el contacto apareció <code>Avail</code>.</td></tr>
-  <tr><td>Audio sin llegar en una dirección</td><td>SDP anunciaba una IP que el cliente no podía alcanzar (NAT).</td><td><code>external_media_address</code>, <code>media_address</code>, <code>local_net</code>, <code>rtp_symmetric</code> y reenvío UDP en VMware.</td></tr>
-  <tr><td>El frontend mostraba «sin conexión» aunque la API estaba arriba</td><td>Tiempo de espera corto durante la caída de MySQL.</td><td>Se mantuvo el timeout de 9 s, se mejoró el mensaje para distinguir 503 y se agregó el detalle del error.</td></tr>
-  <tr><td><code>/api/salud</code> exponía el mensaje interno de Knex</td><td>Se devolvía <code>error.message</code> en el JSON.</td><td>Se reemplazó por un mensaje genérico; el detalle queda solo en los logs.</td></tr>
-</table>
+<h2>i) Problemas y conclusiones</h2>
+<p>Al principio el backend no arrancaba porque <code>acquireConnectionTimeout</code> estaba dentro de <code>pool</code>; lo moví a la raíz de la configuración. También apareció un problema de autenticación con MySQL 8 que resolví con <code>allowPublicKeyRetrieval</code>. Asterisk entró en reinicio continuo al sobrescribir el <code>ENTRYPOINT</code> y perderse el <code>CMD</code> original; lo corregí declarándolo otra vez.</p>
+<p>En la parte SIP, el contacto del softphone no aparecía disponible hasta que unifiqué contraseñas y reinicié el cliente. El audio dependió de ajustar la dirección externa del SDP y de reenviar todo el rango RTP en VMware. Finalmente, el endpoint de salud mostraba el mensaje interno de Knex; lo cambié por un texto genérico y dejé el detalle en los logs.</p>
+<p>En conjunto, el trabajo cumplió lo planteado: el sistema arranca de forma declarativa, la API valida y degrada con elegancia, los datos sobreviven a los reinicios y las llamadas funcionan en los dos sentidos. Lo que más aprendí fue a mirar cada capa por separado —red, contenedor, base y señalización— para encontrar la causa de cada fallo.</p>
 
-<p><b>Conclusiones.</b> La práctica demuestra que Docker Compose permite describir un sistema
-distribuido completo de forma declarativa: dependencias, redes, volúmenes, healthchecks y variables de
-entorno quedan versionados. La separación en contenedores obliga a pensar en puertos, NAT y ciclos de
-vida, y hace visibles fallos que en un monolito quedarían ocultos. La API cumple el contrato REST,
-valida con Joi y degrada con elegancia cuando MySQL falla; el frontend comunica ese estado al usuario.
-Asterisk completa la parte de tiempo real: con PJSIP, un plan de marcado mínimo y una configuración NAT
-correcta se consiguen llamadas bidireccionales con audio. Las pruebas de persistencia, caída y
-recuperación, junto con las llamadas en ambos sentidos, cubren los escenarios exigidos por el examen.</p>
-
+<div class="page-break"></div>
 <h2>j) Referencias</h2>
-<ol class="refs">
-  <li>Docker Inc. <i>Docker Compose file reference</i> — services, networks, volumes, healthcheck y depends_on. <span class="mono">https://docs.docker.com/compose/</span></li>
-  <li>Docker Inc. <i>MySQL 8.0 Official Image</i>. <span class="mono">https://hub.docker.com/_/mysql</span></li>
-  <li>Knex.js. <i>Migrations and Seeds</i>. <span class="mono">https://knexjs.org/guide/migrations.html</span></li>
-  <li>Joi. <i>API Reference — object schemas and validation options</i>. <span class="mono">https://joi.dev/api/</span></li>
-  <li>Asterisk Project. <i>Configuring res_pjsip</i>. <span class="mono">https://docs.asterisk.org/Configuration/Channel-Drivers/SIP/Configuring-res_pjsip/</span></li>
-  <li>IETF. <i>RFC 3261 — SIP: Session Initiation Protocol</i>, 2002.</li>
-  <li>IETF. <i>RFC 3550 — RTP: A Transport Protocol for Real-Time Applications</i>, 2003.</li>
-  <li>MicroSIP. <i>Softphone SIP para Windows</i>. <span class="mono">https://www.microsip.org/</span></li>
-  <li>Zoiper. <i>Softphone SIP</i>. <span class="mono">https://www.zoiper.com/</span></li>
-</ol>
-
-<p class="firma">Informe elaborado a partir de las pruebas ejecutadas el 13/12/2026. Evidencias completas:
-<code>informe/evidencias/</code> (capturas PNG, sesiones de API, registros SIP, salidas de contenedores).</p>
+<p class="refs">Asterisk Project. (s.f.). <i>Configuring res_pjsip</i>. Documentación de Asterisk. https://docs.asterisk.org/Configuration/Channel-Drivers/SIP/Configuring-res_pjsip/</p>
+<p class="refs">Docker Inc. (s.f.). <i>Docker Compose file reference</i>. https://docs.docker.com/compose/</p>
+<p class="refs">Docker Inc. (s.f.). <i>MySQL 8.0 official image</i>. Docker Hub. https://hub.docker.com/_/mysql</p>
+<p class="refs">IETF. (2002). <i>RFC 3261: SIP: Session Initiation Protocol</i>. https://www.rfc-editor.org/rfc/rfc3261</p>
+<p class="refs">IETF. (2003). <i>RFC 3550: RTP: A Transport Protocol for Real-Time Applications</i>. https://www.rfc-editor.org/rfc/rfc3550</p>
+<p class="refs">Knex.js. (s.f.). <i>Migrations and seeds</i>. https://knexjs.org/guide/migrations.html</p>
+<p class="refs">MicroSIP. (s.f.). <i>MicroSIP SIP softphone</i>. https://www.microsip.org/</p>
+<p class="refs">Zoiper. (s.f.). <i>Zoiper softphone</i>. https://www.zoiper.com/</p>
 
 </body>
 </html>
