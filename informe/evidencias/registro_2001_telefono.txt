@@ -1,0 +1,18 @@
+﻿=== Registro del telefono 2001 (2026-12-13 22:20) ===
+
+  Contact:  <Aor/ContactUri..............................> <Hash....> <Status> <RTT(ms)..>
+==========================================================================================
+
+  Contact:  1001/sip:1001@10.10.10.1:64909;ob;x-ast-orig-h 2c66011f9d Avail         3.724
+  Contact:  2001/sip:2001@192.168.3.26:56253;rinstance=f94 1ee0377d64 Avail       137.699
+
+Objects found: 2
+
+
+=== Endpoints ===
+ Endpoint:  <Endpoint/CID.....................................>  <State.....>  <Channels.>
+      Contact:  <Aor/ContactUri..........................> <Hash....> <Status> <RTT(ms)..>
+ Endpoint:  1001                                                 Not in use    0 of inf
+      Contact:  1001/sip:1001@10.10.10.1:64909;ob;x-ast-or 2c66011f9d Avail         3.724
+ Endpoint:  2001                                                 Not in use    0 of inf
+      Contact:  2001/sip:2001@192.168.3.26:56253;rinstance 1ee0377d64 Avail       137.699
